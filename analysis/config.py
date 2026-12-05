@@ -1,4 +1,4 @@
-"""Project-wide constants and paths for the CISC7204 Team 05 analysis."""
+"""Project-wide constants and paths for the road collision analysis."""
 
 from __future__ import annotations
 

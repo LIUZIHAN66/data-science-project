@@ -1,6 +1,6 @@
 # Road surface and the severity of traffic collisions
 
-**Completed CISC7204 group project · Team 05 · Great Britain, 2021–2025**
+**Completed CISC7204 coursework · Great Britain, 2021–2025**
 
 Among police-reported injury collisions, how does the share involving a death or serious injury differ between dry and wet or damp roads? Does the difference vary with the population density of the area? The overall comparison covers Great Britain. The density analysis covers England and Wales, where the source provides a consistent small-area geography for this study.
 
@@ -48,4 +48,4 @@ python -m analysis.run_analysis
 
 The scripts store downloaded inputs in `data/raw/`, prepare them in `data/processed/`, and write output to `analysis/outputs/`. The DfT five-year download rolls forward. If it has advanced past this study period, use the 2021–2025 annual collision files from DfT and combine them into `data/raw/dft_collisions_last_5_years.csv` with one header row before building the dataset. Publishers can revise historical records, so recreated figures may differ slightly from the archived results.
 
-Analysis and original charts by CISC7204 Team 05. Portfolio presentation by Zihan Liu.
+Portfolio presentation by Zihan Liu.

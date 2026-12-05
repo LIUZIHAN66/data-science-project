@@ -1,4 +1,4 @@
-"""Build the harmonised analysis table for the CISC7204 Team 05 project.
+"""Build the harmonised analysis table for the road collision project.
 
 Inputs (all in data/raw/):
   - dft_collisions_last_5_years.csv
